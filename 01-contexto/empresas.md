@@ -113,3 +113,62 @@ Gerente (1): dirige y prepara presupuestos
 ```text
 …
 ```
+
+---
+
+# Primera evaluación · Partes D y E
+
+> Pega este bloque **al final** de tu `empresas.md`. Sustituye cada `…` por tu respuesta.
+
+## Parte D · Organización de una empresa
+
+Elige una empresa: TecnoTienda, RedesMancha o Aplicaciones Centro. Usa solo la descripción de «Los casos», al principio de este archivo.
+
+**Empresa elegida:** TecnoTienda
+
+Escribe todas sus áreas. Añade las filas que necesites y no inventes departamentos que no aparecen en el caso. Si hiciste el organigrama opcional, puedes aprovecharlo.
+
+| Área o departamento | Personal responsable (quién y cuántas personas) | Funciones principales |
+|---|---|---|
+| Dirección | Propietaria | Elige los proveedores y fija los precios. |
+| Atención al público | Dos dependientes | Atienden el mostrador, venden y recogen los equipos que llegan para reparar. |
+| Taller | Técnico | Hace las reparaciones y el mantenimiento. |
+| Administración | Administrativa | Gestiona los pedidos de la web, las facturas y los pagos. |
+
+**D1. ¿Quién dirige o coordina el trabajo de la empresa?**
+
+Respuesta: La propietaria de la empresa.
+
+**D2. Pon un ejemplo de cómo colaboran dos áreas para atender a un cliente. Di qué hace cada una.**
+
+Respuesta: Un cliente llega a la tienda con un portátil que tiene problemas de hardware, allí lo atienden los dependientes, le preguntan qué le pasa al dispositivo y lo recogen para repararlo. Posteriormente, el técnico repara el ordenador en el taller y se asegura de que vuelve a funcionar correctamente. Por último, el cliente vuelve a la tienda, donde los dependientes le entregan de nuevo su portátil y le cobran.
+
+## Parte E · Necesidades más demandadas
+
+Cinco empresas de la zona dicen qué necesitan. Los datos son ficticios.
+
+| Empresa | Necesidades informáticas |
+|---|---|
+| Comercio | Red wifi y copias de seguridad |
+| Clínica | Seguridad informática y copias de seguridad |
+| Academia | Red wifi y mantenimiento |
+| Asesoría | Acceso remoto y copias de seguridad |
+| Taller | Red wifi y mantenimiento |
+
+**E1. ¿En cuántas empresas aparece cada necesidad?**
+
+| Necesidad informática | Número de empresas |
+|---|---|
+| Red wifi | 3 |
+| Copias de seguridad | 3 |
+| Seguridad informática | 1 |
+| Mantenimiento | 2 |
+| Acceso remoto | 1 |
+
+**E2. ¿Cuáles son las dos necesidades más demandadas en este grupo de empresas?**
+
+Respuesta: Las dos necesidades más demandadas en este grupo de empresas son las redes wifi y las copias de seguridad.
+
+**E3. Justifica tu respuesta con los números de E1.**
+
+Respuesta: Tanto el apartado de red wifi como el de copias de seguridad son necesidades de 3 empresas, mientras que una empresa necesita seguridad informática, dos necesitan mantenimiento y una última necesita acceso remoto.
