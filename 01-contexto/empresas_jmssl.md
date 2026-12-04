@@ -171,4 +171,4 @@ Respuesta: Las dos necesidades más demandadas en este grupo de empresas son las
 
 **E3. Justifica tu respuesta con los números de E1.**
 
-Respuesta: Tanto el apartado de red wifi como el de copias de seguridad son necesidades de 3 empresas, mientras que una empresa necesita seguridad informática, dos necesitan mantenimiento y una última necesita acceso remoto.
+Respuesta: Tanto el apartado de red wifi como el de copias de seguridad son parte de las necesidades de 3 empresas, mientras que una sola empresa necesita seguridad informática, dos empresas necesitan mantenimiento y una última empresa necesita acceso remoto.
